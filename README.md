@@ -36,7 +36,7 @@ The files call a line a "claim". It is the same thing.
 - It does not say whether a method will work for your problem.
 - It does not rank methods, names or fields.
 
-An empty spot in the map is not a finding. Each blank will say whether nobody has looked, or someone looked and found nothing.
+An empty spot in the map is not a finding. It may only mean that nobody has looked.
 
 ## What is not here yet
 
