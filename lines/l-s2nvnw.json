@@ -1,0 +1,20 @@
+{
+  "id": "l-s2nvnw",
+  "slug": "growth-bound-method-broader--interval-reachability-analysis",
+  "broader": "m-hgv5pr",
+  "claim": "broader",
+  "evidence": [
+    {
+      "quote": null,
+      "source": "s-rt6d4s",
+      "support": "shown",
+      "where": "Keywords",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "holds": "always",
+  "method": "m-vtatgt",
+  "state": "unchecked"
+}

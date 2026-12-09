@@ -1,0 +1,21 @@
+{
+  "id": "l-vwnte2",
+  "slug": "max-product-variant-of--sum-product",
+  "claim": "variant-of",
+  "method": "m-bpdadv",
+  "other": "m-ypvn5n",
+  "changed": "Each message keeps the single best fit instead of adding up all fits.",
+  "evidence": [
+    {
+      "source": "s-q4e8ax",
+      "where": "Section IV-B",
+      "quote": null,
+      "support": "stated",
+      "changed_as_written": null,
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "l-sd37p5",
+  "slug": "field-words-constraint-programming",
+  "claim": "name",
+  "of_field": "f-pqvbk7",
+  "name": "Constraint Programming",
+  "match": "broadMatch",
+  "evidence": [
+    {
+      "source": "s-hwa9x9",
+      "where": "Section 1",
+      "quote": null,
+      "support": "shown",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

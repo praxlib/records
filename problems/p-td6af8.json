@@ -1,0 +1,10 @@
+{
+  "id": "p-td6af8",
+  "slug": "decode-quantum-code",
+  "prefLabel": "A correction for a quantum code",
+  "given": "The results of the checks of a quantum code after errors have struck.",
+  "wanted": "A correction that undoes the errors.",
+  "aim": "estimate",
+  "broader": "p-v9aaap",
+  "placed_by": []
+}

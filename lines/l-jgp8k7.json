@@ -1,0 +1,20 @@
+{
+  "id": "l-jgp8k7",
+  "slug": "mixed-monotonicity-method-broader--interval-reachability-analysis",
+  "claim": "broader",
+  "method": "m-sesgjq",
+  "broader": "m-hgv5pr",
+  "holds": "always",
+  "evidence": [
+    {
+      "source": "s-rt6d4s",
+      "where": "Keywords",
+      "quote": null,
+      "support": "shown",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

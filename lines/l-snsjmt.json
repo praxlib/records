@@ -1,0 +1,24 @@
+{
+  "id": "l-snsjmt",
+  "slug": "bethe-approximation-used-in--subfields-3109--total-over-all-settings",
+  "claim": "used-in",
+  "method": "m-aa9nkp",
+  "field": "f-bxm292",
+  "problem": "p-cqyap3",
+  "evidence": [
+    {
+      "source": "s-gfqgqz",
+      "where": "Section I",
+      "quote": null,
+      "support": "stated",
+      "name_as_written": "Bethe approximation",
+      "field_as_written": "physics",
+      "uptake": "common",
+      "outcome": "not-stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

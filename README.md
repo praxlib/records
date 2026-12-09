@@ -6,7 +6,7 @@ This repository is the map itself. Every record is a plain file.
 
 ## Status
 
-Setup. The first records are being moved in.
+Setup. The map holds 14 methods, 10 problems, 12 sources and 30 lines, filed under 20 fields.
 
 Every line was written by an AI run. None has yet been checked against its source by anyone else. Treat all of it as a draft.
 
@@ -21,6 +21,14 @@ Every line was written by an AI run. None has yet been checked against its sourc
 | Line | One statement, such as "this method is used for this problem in this field" or "this field calls the method by this name" |
 
 Every line names its source and the place in it. Who wrote it, when, what has checked it and its earlier wordings are being added.
+
+## How the files are laid out
+
+One file for each record, in a folder for its kind: `methods`, `problems`, `fields`, `sources` and `lines`.
+
+Every record has a permanent id, such as `m-4k7q2x`, and its file is named by it. The first letter gives the kind. The rest says nothing about the record, because names change and ids do not. `ids.txt` lists every id ever given, so that none is given twice.
+
+The files call a line a "claim". It is the same thing.
 
 ## What praxlib does not do
 

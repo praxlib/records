@@ -1,0 +1,24 @@
+{
+  "id": "l-zdvw72",
+  "slug": "sum-product-used-in--subfields-1702--weigh-each-unknown",
+  "claim": "used-in",
+  "method": "m-ypvn5n",
+  "field": "f-pqvbk7",
+  "problem": "p-dys934",
+  "evidence": [
+    {
+      "source": "s-q4e8ax",
+      "where": "Appendix B",
+      "quote": null,
+      "support": "stated",
+      "name_as_written": "Pearl's belief propagation algorithm",
+      "field_as_written": "artificial intelligence",
+      "uptake": "not-stated",
+      "outcome": "not-stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

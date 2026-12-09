@@ -1,0 +1,40 @@
+{
+  "id": "l-jrnqdn",
+  "slug": "feasibility-based-bounds-tightening-built-on--interval-arithmetic",
+  "claim": "built-on",
+  "method": "m-nam5ee",
+  "on": "m-yhnaw5",
+  "adds": "Runs it forward, then in reverse, and repeats until nothing changes.",
+  "evidence": [
+    {
+      "source": "s-hwa9x9",
+      "where": "Section 2",
+      "quote": null,
+      "support": "stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    },
+    {
+      "source": "s-hwa9x9",
+      "where": "Section 2",
+      "quote": null,
+      "support": "stated",
+      "adds_as_written": null,
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    },
+    {
+      "source": "s-hwa9x9",
+      "where": "Section 2",
+      "quote": null,
+      "support": "stated",
+      "adds_as_written": null,
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

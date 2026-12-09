@@ -1,0 +1,23 @@
+{
+  "id": "l-k79nvd",
+  "slug": "forward-backward-broader--sum-product",
+  "claim": "broader",
+  "method": "m-bxc35x",
+  "broader": "m-ypvn5n",
+  "holds": "under-conditions",
+  "conditions_plain": "The unknowns are the hidden states of a chain, each with one reading.",
+  "done_this_way": "not-looked",
+  "evidence": [
+    {
+      "source": "s-q4e8ax",
+      "where": "Section IV-A",
+      "quote": null,
+      "support": "stated",
+      "conditions_as_written": null,
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

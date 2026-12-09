@@ -1,0 +1,30 @@
+{
+  "id": "l-ws3q3d",
+  "slug": "interval-arithmetic-name--interval-bound-propagation",
+  "claim": "name",
+  "method": "m-yhnaw5",
+  "name": "interval bound propagation",
+  "field": "f-pqvbk7",
+  "evidence": [
+    {
+      "source": "s-y3d8rf",
+      "where": "Section 1",
+      "quote": null,
+      "support": "compared",
+      "name_as_written": "interval bound propagation (IBP)",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    },
+    {
+      "source": "s-y3d8rf",
+      "where": "Section 3",
+      "quote": null,
+      "support": "compared",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

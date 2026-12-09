@@ -1,0 +1,32 @@
+{
+  "id": "l-d4ms3c",
+  "slug": "viterbi-broader--max-product",
+  "claim": "broader",
+  "method": "m-mtcbw2",
+  "broader": "m-bpdadv",
+  "holds": "under-conditions",
+  "conditions_plain": "The unknowns form a chain, and the sweep runs forward only, followed by a trace back.",
+  "done_this_way": "not-looked",
+  "evidence": [
+    {
+      "source": "s-q4e8ax",
+      "where": "Section IV-B",
+      "quote": null,
+      "support": "stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    },
+    {
+      "source": "s-q4e8ax",
+      "where": "Section IV-B",
+      "quote": null,
+      "support": "stated",
+      "conditions_as_written": null,
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

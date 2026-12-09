@@ -1,0 +1,32 @@
+{
+  "id": "l-cd9nn6",
+  "slug": "bethe-approximation-agrees-with--sum-product",
+  "claim": "agrees-with",
+  "method": "m-aa9nkp",
+  "other": "m-ypvn5n",
+  "holds": "under-conditions",
+  "conditions_plain": "Only at the points where the messages have stopped changing. Both are exact only when the network has no loops.",
+  "evidence": [
+    {
+      "source": "s-gfqgqz",
+      "where": "Abstract",
+      "quote": null,
+      "support": "stated",
+      "conditions_as_written": null,
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    },
+    {
+      "source": "s-gfqgqz",
+      "where": "Abstract",
+      "quote": null,
+      "support": "stated",
+      "conditions_as_written": null,
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

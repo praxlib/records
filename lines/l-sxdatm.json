@@ -1,0 +1,22 @@
+{
+  "id": "l-sxdatm",
+  "slug": "feasibility-based-bounds-tightening-name--bounds-propagation",
+  "claim": "name",
+  "method": "m-nam5ee",
+  "name": "bounds propagation",
+  "field": "f-pqvbk7",
+  "evidence": [
+    {
+      "source": "s-x9khw6",
+      "where": "Section 5.1",
+      "quote": null,
+      "support": "stated",
+      "name_as_written": "bounds propagation techniques",
+      "field_as_written": "CP",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

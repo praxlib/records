@@ -1,0 +1,24 @@
+{
+  "id": "l-bjbtgc",
+  "slug": "difference-in-differences-used-in--subfields-2739--effect-of-a-change",
+  "claim": "used-in",
+  "method": "m-6qhkw7",
+  "field": "f-jzmf5q",
+  "problem": "p-kyjetc",
+  "evidence": [
+    {
+      "source": "s-6255my",
+      "where": "Abstract",
+      "quote": null,
+      "support": "stated",
+      "name_as_written": "difference in difference",
+      "field_as_written": "public health policy research",
+      "uptake": "common",
+      "outcome": "not-stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

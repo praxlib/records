@@ -1,0 +1,26 @@
+{
+  "id": "l-rhm86j",
+  "slug": "difference-in-differences-used-in--subfields-2002--effect-of-a-change",
+  "claim": "used-in",
+  "method": "m-6qhkw7",
+  "field": "f-kxsvgv",
+  "problem": "p-kyjetc",
+  "evidence": [
+    {
+      "source": "s-qavhgn",
+      "where": "Abstract",
+      "quote": null,
+      "support": "stated",
+      "name_as_written": "Differences-in-Differences estimation (DD)",
+      "field_as_written": null,
+      "uptake": "common",
+      "outcome": "works-within-limits",
+      "limits_as_written": null,
+      "limits_plain": "The usual way of working out its error bars can understate the uncertainty.",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}
