@@ -1,0 +1,21 @@
+{
+  "id": "l-x3gcwn",
+  "slug": "max-product-name--min-sum-algorithm",
+  "claim": "name",
+  "method": "m-bpdadv",
+  "name": "min-sum algorithm",
+  "field": null,
+  "evidence": [
+    {
+      "source": "s-q4e8ax",
+      "where": "Section IV-B",
+      "quote": null,
+      "support": "compared",
+      "name_as_written": "min-sum algorithm",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

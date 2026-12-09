@@ -1,0 +1,30 @@
+{
+  "id": "l-3dsnp5",
+  "slug": "interval-domain-built-on--interval-arithmetic",
+  "claim": "built-on",
+  "method": "m-wdzm5g",
+  "on": "m-yhnaw5",
+  "adds": "Rules for branches and for loops.",
+  "evidence": [
+    {
+      "source": "s-45ny8z",
+      "where": "slide 'Interval arithmetic: multiplication'",
+      "quote": null,
+      "support": "shown",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    },
+    {
+      "source": "s-45ny8z",
+      "where": "slide 'Interval widening'",
+      "quote": null,
+      "support": "shown",
+      "adds_as_written": null,
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

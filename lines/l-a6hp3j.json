@@ -1,0 +1,39 @@
+{
+  "id": "l-a6hp3j",
+  "slug": "feasibility-based-bounds-tightening-used-in--subfields-1803--shrink-ranges",
+  "claim": "used-in",
+  "method": "m-nam5ee",
+  "field": "f-yst55k",
+  "problem": "p-p5vmff",
+  "evidence": [
+    {
+      "source": "s-x9khw6",
+      "where": "Introduction",
+      "quote": null,
+      "support": "stated",
+      "name_as_written": "bounds tightening",
+      "field_as_written": "global optimization of MINLPs",
+      "uptake": "common",
+      "outcome": "not-stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    },
+    {
+      "source": "s-hwa9x9",
+      "where": "Section 2",
+      "quote": null,
+      "support": "stated",
+      "name_as_written": "FBBT",
+      "field_as_written": null,
+      "uptake": "not-stated",
+      "outcome": "works-within-limits",
+      "limits_as_written": null,
+      "limits_plain": "It may never settle on final ranges in a finite number of rounds.",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

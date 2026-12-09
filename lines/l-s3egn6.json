@@ -1,0 +1,24 @@
+{
+  "id": "l-s3egn6",
+  "slug": "interval-arithmetic-used-in--subfields-1702--bound-network-output",
+  "claim": "used-in",
+  "method": "m-yhnaw5",
+  "field": "f-pqvbk7",
+  "problem": "p-zmpkje",
+  "evidence": [
+    {
+      "source": "s-y3d8rf",
+      "where": "Section 1",
+      "quote": null,
+      "support": "shown",
+      "name_as_written": "interval bound propagation (IBP)",
+      "field_as_written": null,
+      "uptake": "not-stated",
+      "outcome": "not-stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "l-bqreda",
+  "slug": "sum-product-name--belief-propagation",
+  "claim": "name",
+  "method": "m-ypvn5n",
+  "name": "belief propagation",
+  "field": "f-pqvbk7",
+  "evidence": [
+    {
+      "source": "s-gfqgqz",
+      "where": "Section II",
+      "quote": null,
+      "support": "stated",
+      "name_as_written": "BP",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    },
+    {
+      "source": "s-q4e8ax",
+      "where": "Abstract",
+      "quote": null,
+      "support": "compared",
+      "name_as_written": "Pearl's belief propagation algorithm",
+      "field_as_written": "artificial intelligence",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

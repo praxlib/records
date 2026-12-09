@@ -1,0 +1,24 @@
+{
+  "id": "l-5z49f7",
+  "slug": "interval-domain-used-in--subfields-1712--bound-program-values",
+  "claim": "used-in",
+  "method": "m-wdzm5g",
+  "field": "f-9x36tm",
+  "problem": "p-hh7rex",
+  "evidence": [
+    {
+      "source": "s-45ny8z",
+      "where": "slide 'Reminder: Intervals'",
+      "quote": null,
+      "support": "shown",
+      "name_as_written": "Intervals",
+      "field_as_written": "Program Verification",
+      "uptake": "not-stated",
+      "outcome": "not-stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

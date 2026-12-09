@@ -1,0 +1,24 @@
+{
+  "id": "l-cgxxnk",
+  "slug": "interval-reachability-analysis-used-in--subfields-2207--bound-reachable-states",
+  "claim": "used-in",
+  "method": "m-hgv5pr",
+  "field": "f-dmee7j",
+  "problem": "p-byt4h6",
+  "evidence": [
+    {
+      "source": "s-cqwh5c",
+      "where": "About this book",
+      "quote": null,
+      "support": "stated",
+      "name_as_written": "Interval Reachability Analysis",
+      "field_as_written": "Control and Verification",
+      "uptake": "not-stated",
+      "outcome": "not-stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

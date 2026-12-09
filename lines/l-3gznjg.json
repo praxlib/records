@@ -1,0 +1,21 @@
+{
+  "id": "l-3gznjg",
+  "slug": "difference-in-differences-name--differences-in-differences-estimation",
+  "claim": "name",
+  "method": "m-6qhkw7",
+  "name": "Differences-in-Differences estimation",
+  "field": "f-kxsvgv",
+  "evidence": [
+    {
+      "source": "s-qavhgn",
+      "where": "Abstract",
+      "quote": null,
+      "support": "compared",
+      "name_as_written": "Differences-in-Differences estimation (DD)",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "m-hgv5pr",
+  "slug": "interval-reachability-analysis",
+  "symbol": "Ir",
+  "level": "family",
+  "prefLabel": "interval reachability analysis",
+  "definition": "Any way of enclosing in a box every state that a changing system can reach.",
+  "steps": [],
+  "carried_out_by": "calculation",
+  "exactMatch": []
+}

@@ -1,0 +1,23 @@
+{
+  "id": "l-4szv4k",
+  "slug": "kalman-filter-broader--sum-product",
+  "claim": "broader",
+  "method": "m-yy74vb",
+  "broader": "m-ypvn5n",
+  "holds": "under-conditions",
+  "conditions_plain": "The network of unknowns has no loops, and every score is a bell curve.",
+  "done_this_way": "not-looked",
+  "evidence": [
+    {
+      "source": "s-q4e8ax",
+      "where": "Section IV-C",
+      "quote": null,
+      "support": "stated",
+      "conditions_as_written": null,
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

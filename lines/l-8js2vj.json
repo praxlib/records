@@ -1,0 +1,22 @@
+{
+  "id": "l-8js2vj",
+  "slug": "fast-fourier-transform-broader--sum-product",
+  "claim": "broader",
+  "method": "m-3454q2",
+  "broader": "m-ypvn5n",
+  "holds": "under-conditions",
+  "conditions_plain": null,
+  "done_this_way": "not-looked",
+  "evidence": [
+    {
+      "source": "s-q4e8ax",
+      "where": "Section VI-D",
+      "quote": null,
+      "support": "stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

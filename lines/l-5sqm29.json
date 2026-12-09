@@ -1,0 +1,19 @@
+{
+  "id": "l-5sqm29",
+  "slug": "feasibility-based-bounds-tightening-same-as--bounds-propagation",
+  "claim": "same-as",
+  "method": "m-nam5ee",
+  "other": "bounds-propagation",
+  "evidence": [
+    {
+      "source": "s-x9khw6",
+      "where": "Section 5.1",
+      "quote": null,
+      "support": "stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

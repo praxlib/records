@@ -1,0 +1,37 @@
+{
+  "id": "l-t5espt",
+  "slug": "sum-product-used-in--subfields-1705--decode-noisy-message",
+  "claim": "used-in",
+  "method": "m-ypvn5n",
+  "field": "f-vqcemn",
+  "problem": "p-v9aaap",
+  "evidence": [
+    {
+      "source": "s-wzk84s",
+      "where": "Section I",
+      "quote": null,
+      "support": "stated",
+      "name_as_written": "iterative belief propagation (BP)",
+      "field_as_written": null,
+      "uptake": "not-stated",
+      "outcome": "works",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    },
+    {
+      "source": "s-gfqgqz",
+      "where": "Section I",
+      "quote": null,
+      "support": "stated",
+      "name_as_written": "sum-product algorithm",
+      "field_as_written": null,
+      "uptake": "not-stated",
+      "outcome": "not-stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}

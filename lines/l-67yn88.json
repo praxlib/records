@@ -1,0 +1,24 @@
+{
+  "id": "l-67yn88",
+  "slug": "feasibility-based-bounds-tightening-used-in--subfields-1702--shrink-ranges",
+  "claim": "used-in",
+  "method": "m-nam5ee",
+  "field": "f-pqvbk7",
+  "problem": "p-p5vmff",
+  "evidence": [
+    {
+      "source": "s-x9khw6",
+      "where": "Section 5.1",
+      "quote": null,
+      "support": "stated",
+      "name_as_written": "bounds propagation techniques",
+      "field_as_written": "CP",
+      "uptake": "common",
+      "outcome": "not-stated",
+      "runs": [],
+      "quote_found": null,
+      "reviewed_by": null
+    }
+  ],
+  "state": "unchecked"
+}
