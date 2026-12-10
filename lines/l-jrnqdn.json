@@ -13,27 +13,8 @@
       "support": "stated",
       "runs": [],
       "quote_found": null,
-      "reviewed_by": null
-    },
-    {
-      "source": "s-hwa9x9",
-      "where": "Section 2",
-      "quote": null,
-      "support": "stated",
-      "adds_as_written": null,
-      "runs": [],
-      "quote_found": null,
-      "reviewed_by": null
-    },
-    {
-      "source": "s-hwa9x9",
-      "where": "Section 2",
-      "quote": null,
-      "support": "stated",
-      "adds_as_written": null,
-      "runs": [],
-      "quote_found": null,
-      "reviewed_by": null
+      "reviewed_by": null,
+      "adds_as_written": null
     }
   ],
   "author": {
@@ -56,7 +37,56 @@
         "note": "in a planning session",
         "name": null
       },
-      "reason": null
+      "reason": null,
+      "was": {
+        "claim": "built-on",
+        "method": "m-nam5ee",
+        "on": "m-yhnaw5",
+        "adds": "Runs it forward, then in reverse, and repeats until nothing changes.",
+        "evidence": [
+          {
+            "source": "s-hwa9x9",
+            "where": "Section 2",
+            "quote": null,
+            "support": "stated",
+            "runs": [],
+            "quote_found": null,
+            "reviewed_by": null
+          },
+          {
+            "source": "s-hwa9x9",
+            "where": "Section 2",
+            "quote": null,
+            "support": "stated",
+            "adds_as_written": null,
+            "runs": [],
+            "quote_found": null,
+            "reviewed_by": null
+          },
+          {
+            "source": "s-hwa9x9",
+            "where": "Section 2",
+            "quote": null,
+            "support": "stated",
+            "adds_as_written": null,
+            "runs": [],
+            "quote_found": null,
+            "reviewed_by": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "date": "2026-12-10",
+      "author": {
+        "kind": "ai-run",
+        "tool": "Claude",
+        "model": null,
+        "note": "in a run to fix doubled sources",
+        "name": null
+      },
+      "reason": "The same source and place had been recorded more than once. The repeated entries are now one."
     }
   ],
   "checks": [],

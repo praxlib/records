@@ -14,25 +14,12 @@
       "name_as_written": "difference-in-difference",
       "field_as_written": "epidemiologic research",
       "uptake": "some",
-      "outcome": "not-stated",
-      "runs": [],
-      "quote_found": null,
-      "reviewed_by": null
-    },
-    {
-      "source": "s-vnszya",
-      "where": "Abstract",
-      "quote": null,
-      "support": "stated",
-      "name_as_written": "difference-in-difference",
-      "field_as_written": "epidemiologic research",
-      "uptake": "not-stated",
       "outcome": "works-within-limits",
-      "limits_as_written": null,
-      "limits_plain": "It rests on strong assumptions about the two groups.",
       "runs": [],
       "quote_found": null,
-      "reviewed_by": null
+      "reviewed_by": null,
+      "limits_as_written": null,
+      "limits_plain": "It rests on strong assumptions about the two groups."
     }
   ],
   "author": {
@@ -55,7 +42,55 @@
         "note": "in a planning session",
         "name": null
       },
-      "reason": null
+      "reason": null,
+      "was": {
+        "claim": "used-in",
+        "method": "m-6qhkw7",
+        "field": "f-t5c2kw",
+        "problem": "p-kyjetc",
+        "evidence": [
+          {
+            "source": "s-vnszya",
+            "where": "Abstract",
+            "quote": null,
+            "support": "stated",
+            "name_as_written": "difference-in-difference",
+            "field_as_written": "epidemiologic research",
+            "uptake": "some",
+            "outcome": "not-stated",
+            "runs": [],
+            "quote_found": null,
+            "reviewed_by": null
+          },
+          {
+            "source": "s-vnszya",
+            "where": "Abstract",
+            "quote": null,
+            "support": "stated",
+            "name_as_written": "difference-in-difference",
+            "field_as_written": "epidemiologic research",
+            "uptake": "not-stated",
+            "outcome": "works-within-limits",
+            "limits_as_written": null,
+            "limits_plain": "It rests on strong assumptions about the two groups.",
+            "runs": [],
+            "quote_found": null,
+            "reviewed_by": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "date": "2026-12-10",
+      "author": {
+        "kind": "ai-run",
+        "tool": "Claude",
+        "model": null,
+        "note": "in a run to fix doubled sources",
+        "name": null
+      },
+      "reason": "The same source and place had been recorded more than once. The repeated entries are now one."
     }
   ],
   "checks": [],

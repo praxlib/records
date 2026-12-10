@@ -15,17 +15,8 @@
       "support": "stated",
       "runs": [],
       "quote_found": null,
-      "reviewed_by": null
-    },
-    {
-      "source": "s-q4e8ax",
-      "where": "Section IV-B",
-      "quote": null,
-      "support": "stated",
-      "conditions_as_written": null,
-      "runs": [],
-      "quote_found": null,
-      "reviewed_by": null
+      "reviewed_by": null,
+      "conditions_as_written": null
     }
   ],
   "author": {
@@ -48,7 +39,48 @@
         "note": "in a planning session",
         "name": null
       },
-      "reason": null
+      "reason": null,
+      "was": {
+        "claim": "broader",
+        "method": "m-mtcbw2",
+        "broader": "m-bpdadv",
+        "holds": "under-conditions",
+        "conditions_plain": "The unknowns form a chain, and the sweep runs forward only, followed by a trace back.",
+        "done_this_way": "not-looked",
+        "evidence": [
+          {
+            "source": "s-q4e8ax",
+            "where": "Section IV-B",
+            "quote": null,
+            "support": "stated",
+            "runs": [],
+            "quote_found": null,
+            "reviewed_by": null
+          },
+          {
+            "source": "s-q4e8ax",
+            "where": "Section IV-B",
+            "quote": null,
+            "support": "stated",
+            "conditions_as_written": null,
+            "runs": [],
+            "quote_found": null,
+            "reviewed_by": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "date": "2026-12-10",
+      "author": {
+        "kind": "ai-run",
+        "tool": "Claude",
+        "model": null,
+        "note": "in a run to fix doubled sources",
+        "name": null
+      },
+      "reason": "The same source and place had been recorded more than once. The repeated entries are now one."
     }
   ],
   "checks": [],
