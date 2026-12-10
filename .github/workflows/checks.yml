@@ -19,11 +19,26 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: records
+      - name: Choose the site branch
+        # The site branch with this branch's name when there is one, and main otherwise,
+        # so that a change made in both repositories is checked as one.
+        id: site
+        env:
+          BRANCH: ${{ github.head_ref || github.ref_name }}
+        run: |
+          if git ls-remote --exit-code --heads https://github.com/praxlib/site "refs/heads/$BRANCH" > /dev/null; then
+            ref="$BRANCH"
+          else
+            ref=main
+          fi
+          echo "Using praxlib/site at $ref"
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
       - name: Get the code
         uses: actions/checkout@v4
         with:
           repository: praxlib/site
           path: site
+          ref: ${{ steps.site.outputs.ref }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
