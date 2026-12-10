@@ -16,16 +16,6 @@
       "runs": [],
       "quote_found": null,
       "reviewed_by": null
-    },
-    {
-      "source": "s-gfqgqz",
-      "where": "Abstract",
-      "quote": null,
-      "support": "stated",
-      "conditions_as_written": null,
-      "runs": [],
-      "quote_found": null,
-      "reviewed_by": null
     }
   ],
   "author": {
@@ -48,7 +38,48 @@
         "note": "in a planning session",
         "name": null
       },
-      "reason": null
+      "reason": null,
+      "was": {
+        "claim": "agrees-with",
+        "method": "m-aa9nkp",
+        "other": "m-ypvn5n",
+        "holds": "under-conditions",
+        "conditions_plain": "Only at the points where the messages have stopped changing. Both are exact only when the network has no loops.",
+        "evidence": [
+          {
+            "source": "s-gfqgqz",
+            "where": "Abstract",
+            "quote": null,
+            "support": "stated",
+            "conditions_as_written": null,
+            "runs": [],
+            "quote_found": null,
+            "reviewed_by": null
+          },
+          {
+            "source": "s-gfqgqz",
+            "where": "Abstract",
+            "quote": null,
+            "support": "stated",
+            "conditions_as_written": null,
+            "runs": [],
+            "quote_found": null,
+            "reviewed_by": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "date": "2026-12-10",
+      "author": {
+        "kind": "ai-run",
+        "tool": "Claude",
+        "model": null,
+        "note": "in a run to fix doubled sources",
+        "name": null
+      },
+      "reason": "The same source and place had been recorded more than once. The repeated entries are now one."
     }
   ],
   "checks": [],

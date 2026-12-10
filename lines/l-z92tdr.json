@@ -22,21 +22,6 @@
       "runs": [],
       "quote_found": null,
       "reviewed_by": null
-    },
-    {
-      "source": "s-wzk84s",
-      "where": "Section I",
-      "quote": null,
-      "support": "stated",
-      "name_as_written": "BP",
-      "field_as_written": null,
-      "uptake": "not-stated",
-      "outcome": "works-within-limits",
-      "combined_with_as_written": "BP+OSD",
-      "combined_with": null,
-      "runs": [],
-      "quote_found": null,
-      "reviewed_by": null
     }
   ],
   "author": {
@@ -59,7 +44,59 @@
         "note": "in a planning session",
         "name": null
       },
-      "reason": null
+      "reason": null,
+      "was": {
+        "claim": "used-in",
+        "method": "m-ypvn5n",
+        "field": "f-jadmen",
+        "problem": "p-td6af8",
+        "evidence": [
+          {
+            "source": "s-wzk84s",
+            "where": "Section I",
+            "quote": null,
+            "support": "stated",
+            "name_as_written": "BP",
+            "field_as_written": null,
+            "uptake": "not-stated",
+            "outcome": "works-within-limits",
+            "limits_as_written": null,
+            "combined_with_as_written": "BP+OSD",
+            "combined_with": null,
+            "limits_plain": "On its own it does poorly on these codes, because many different errors look alike to it.",
+            "runs": [],
+            "quote_found": null,
+            "reviewed_by": null
+          },
+          {
+            "source": "s-wzk84s",
+            "where": "Section I",
+            "quote": null,
+            "support": "stated",
+            "name_as_written": "BP",
+            "field_as_written": null,
+            "uptake": "not-stated",
+            "outcome": "works-within-limits",
+            "combined_with_as_written": "BP+OSD",
+            "combined_with": null,
+            "runs": [],
+            "quote_found": null,
+            "reviewed_by": null
+          }
+        ]
+      }
+    },
+    {
+      "n": 2,
+      "date": "2026-12-10",
+      "author": {
+        "kind": "ai-run",
+        "tool": "Claude",
+        "model": null,
+        "note": "in a run to fix doubled sources",
+        "name": null
+      },
+      "reason": "The same source and place had been recorded more than once. The repeated entries are now one."
     }
   ],
   "checks": [],
